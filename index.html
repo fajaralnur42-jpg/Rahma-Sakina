@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160f0a">
+<title>Untuk Kamu, Pecinta Bunga Matahari 🌻</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root{
+  --cream:#fff8e8; --gold:#f6bd3c; --orange:#f28b30; --rose:#e86a73;
+  --ink:#241710; --muted:#806e60; --glass:rgba(255,255,255,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'DM Sans',sans-serif;background:#120d09;color:var(--cream);
+  overflow-x:hidden;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.08;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
+}
+.hero{
+  min-height:100svh;position:relative;display:grid;place-items:center;overflow:hidden;
+  background:
+    linear-gradient(180deg,rgba(0,0,0,.12),rgba(0,0,0,.78)),
+    url("images/foto1.jpg") center/cover no-repeat;
+}
+.hero:after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 50% 38%,transparent 0 20%,rgba(0,0,0,.28) 60%,rgba(0,0,0,.7));
+}
+.glow{position:absolute;width:42vw;height:42vw;border-radius:50%;background:#f6bd3c33;filter:blur(55px);top:5%;left:25%;z-index:1}
+.hero-content{position:relative;z-index:3;text-align:center;padding:30px;max-width:850px}
+.kicker{letter-spacing:.28em;text-transform:uppercase;font-size:.75rem;color:#ffd978;margin-bottom:18px}
+h1{
+  font-family:'Playfair Display',serif;font-size:clamp(3.2rem,9vw,7.4rem);line-height:.93;
+  text-shadow:0 8px 35px #0008;
+}
+h1 span{color:#ffd05b}
+.lead{max-width:620px;margin:25px auto 0;font-size:clamp(1rem,2.2vw,1.25rem);line-height:1.8;color:#fffdeccc}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{
+  border:1px solid #ffffff30;background:#ffffff14;color:white;border-radius:999px;
+  padding:13px 22px;text-decoration:none;backdrop-filter:blur(10px);cursor:pointer;
+  transition:.25s;display:inline-flex;align-items:center;gap:8px
+}
+.btn.primary{background:linear-gradient(135deg,#f6bd3c,#f28b30);border:0;color:#28170a;font-weight:700}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 30px #0005}
+.scroll{position:absolute;bottom:22px;z-index:4;font-size:.78rem;color:#ffffffaa;letter-spacing:.12em}
+.section{padding:100px 6vw;position:relative}
+.section.light{background:var(--cream);color:var(--ink)}
+.container{max-width:1100px;margin:auto}
+.section-title{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,5vw,4rem);line-height:1.05}
+.section-sub{margin-top:12px;color:var(--muted);max-width:620px;line-height:1.7}
+.letter{
+  margin-top:45px;display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:stretch
+}
+.letter-photo{min-height:500px;border-radius:30px;overflow:hidden;box-shadow:0 25px 70px #6d4a2025}
+.letter-photo img{width:100%;height:100%;object-fit:cover}
+.paper{
+  background:#fffdf5;border:1px solid #eadfc9;border-radius:30px;padding:clamp(28px,5vw,55px);
+  box-shadow:0 25px 70px #6d4a2018;position:relative
+}
+.paper:before{content:"🌻";position:absolute;right:28px;top:22px;font-size:32px;transform:rotate(10deg)}
+.paper p{font-family:'Playfair Display',serif;font-size:clamp(1.15rem,2vw,1.4rem);line-height:1.9;margin-bottom:18px;color:#3d2a1f}
+.signature{margin-top:30px;font-family:'Playfair Display',serif;font-style:italic;color:#b46c22;font-size:1.5rem}
+.gallery{background:#17100b;padding-bottom:120px}
+.gallery .section-title{color:#fff7e6}
+.gallery .section-sub{color:#cbbbad}
+.grid{margin-top:45px;display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.card{border-radius:22px;overflow:hidden;min-height:260px;position:relative;cursor:pointer}
+.card:nth-child(1),.card:nth-child(4),.card:nth-child(7){grid-column:span 7}
+.card:nth-child(2),.card:nth-child(3),.card:nth-child(5),.card:nth-child(6),.card:nth-child(8),.card:nth-child(9),.card:nth-child(10){grid-column:span 5}
+.card img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;transition:.7s}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#0008);opacity:.65}
+.card:hover img{transform:scale(1.07)}
+.card .caption{position:absolute;z-index:2;left:20px;bottom:17px;font-weight:600}
+.quote{
+  padding:110px 6vw;text-align:center;background:
+  radial-gradient(circle at 50% 0,#f6bd3c28,transparent 45%),#120d09;
+}
+.quote blockquote{max-width:900px;margin:auto;font-family:'Playfair Display',serif;font-size:clamp(2rem,5vw,4.6rem);line-height:1.08}
+.quote blockquote span{color:#ffd05b}
+.final{
+  min-height:90svh;display:grid;place-items:center;text-align:center;padding:60px 20px;
+  background:linear-gradient(180deg,#120d09,#25150b)
+}
+.final h2{font-family:'Playfair Display',serif;font-size:clamp(3rem,8vw,7rem);line-height:.95}
+.final p{max-width:650px;margin:25px auto;line-height:1.8;color:#dacabe}
+.small{font-size:.8rem;color:#8f7b6d;margin-top:40px}
+.heart{position:fixed;z-index:60;pointer-events:none;animation:floatUp linear forwards;font-size:18px}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+.reveal{opacity:0;transform:translateY(30px);transition:1s ease}
+.reveal.show{opacity:1;transform:none}
+.modal{position:fixed;inset:0;background:#000d;z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal img{max-width:min(100%,1000px);max-height:90vh;border-radius:18px;box-shadow:0 20px 80px #000}
+.close{position:absolute;top:20px;right:25px;color:#fff;background:#ffffff20;border:1px solid #fff4;border-radius:50%;width:45px;height:45px;font-size:24px;cursor:pointer}
+.music-note{position:fixed;right:18px;bottom:18px;z-index:80}
+@media(max-width:800px){
+  .letter{grid-template-columns:1fr}.letter-photo{min-height:420px}
+  .grid{grid-template-columns:1fr 1fr}.card:nth-child(n){grid-column:span 1}
+  .card{min-height:230px}.card img{min-height:230px}
+}
+@media(max-width:520px){
+  .section{padding:75px 20px}.grid{gap:9px}.card{min-height:190px}.card img{min-height:190px}
+  .letter-photo{min-height:350px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="glow"></div>
+  <div class="hero-content reveal">
+    <div class="kicker">sebuah halaman kecil untuk seseorang yang spesial</div>
+    <h1>Hi, <span>Wanita</span><br>yang Aku Perjuangkan.</h1>
+    <p class="lead">
+      Semoga, dari sekian banyak kemungkinan di dunia ini,
+      pilihanmu akhirnya jatuh kepadaku. 🌻
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="#surat">Baca suratnya ❤️</a>
+      <button class="btn" id="heartBtn">Kirim cinta 💌</button>
+    </div>
+  </div>
+  <div class="scroll">SCROLL PELAN-PELAN ↓</div>
+</header>
+
+<section class="section light" id="surat">
+  <div class="container reveal">
+    <div class="kicker" style="color:#b46c22">untukmu</div>
+    <h2 class="section-title">Ada sesuatu yang ingin aku sampaikan.</h2>
+    <p class="section-sub">Bukan surat yang sempurna. Cuma kata-kata sederhana dari seseorang yang sedang belajar memperjuangkanmu.</p>
+
+    <div class="letter">
+      <div class="letter-photo">
+        <img src="images/foto2.jpg" alt="Foto kenangan">
+      </div>
+      <article class="paper">
+        <p>Hi wanita yang saat ini lagi aku perjuangin, semoga pilihanmu aku yaa.</p>
+        <p>Dan buat wanita istimewa setelah ibuku, <b>Rahma Sakina Harahap</b> — semoga dengan kedatangan aku, aku bisa membuatmu percaya bahwa masa lalu tidak harus menentukan indahnya masa depan.</p>
+        <p>Aku nggak janji semuanya akan selalu mudah. Tapi kalau kamu mengizinkan, aku ingin menjadi seseorang yang tetap tinggal, mendengarkan, menemani, dan membuatmu tersenyum lebih banyak.</p>
+        <p>Sehat-sehat selalu, wanita pecinta bunga matahari. 🌻</p>
+        <div class="signature">I Want You... ❤️</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section gallery">
+  <div class="container reveal">
+    <div class="kicker">tentang kamu</div>
+    <h2 class="section-title">Senyummu, versi-versi yang aku suka.</h2>
+    <p class="section-sub">Klik salah satu foto untuk melihatnya lebih dekat.</p>
+    <div class="grid">
+      <div class="card"><img src="images/foto1.jpg"><div class="caption">🌿 senyum di bawah langit</div></div>
+      <div class="card"><img src="images/foto2.jpg"><div class="caption">🌻 bunga matahari</div></div>
+      <div class="card"><img src="images/foto3.jpg"><div class="caption">💙 biru yang cantik</div></div>
+      <div class="card"><img src="images/foto4.jpg"><div class="caption">✨ hari yang sederhana</div></div>
+      <div class="card"><img src="images/foto5.jpg"><div class="caption">🏔️ perjalanan</div></div>
+      <div class="card"><img src="images/foto6.jpg"><div class="caption">🦋 sayap-sayap kecil</div></div>
+      <div class="card"><img src="images/foto7.jpg"><div class="caption">☕ waktu yang tenang</div></div>
+      <div class="card"><img src="images/foto8.jpg"><div class="caption">💙 tetap tersenyum</div></div>
+      <div class="card"><img src="images/foto9.jpg"><div class="caption">🌈 warna-warni kamu</div></div>
+      <div class="card"><img src="images/foto10.jpg"><div class="caption">🌻 untukmu</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="quote reveal">
+  <blockquote>
+    “Kalau bunga matahari selalu mencari cahaya,
+    <span>aku ingin selalu mencari jalan menuju kamu.</span>”
+  </blockquote>
+</section>
+
+<section class="final">
+  <div class="reveal">
+    <div class="kicker">satu pertanyaan kecil</div>
+    <h2>Would you<br>choose me? ❤️</h2>
+    <p>
+      Aku tidak tahu bagaimana akhir dari cerita ini.
+      Tapi aku tahu satu hal: aku ingin mencoba, bersama kamu.
+    </p>
+    <button class="btn primary" id="yesBtn">Aku pilih kamu 🌻</button>
+    <div class="small">dibuat dengan niat baik, sedikit rasa malu, dan banyak rasa sayang.</div>
+  </div>
+</section>
+
+<div class="music-note">
+  <button class="btn" id="musicBtn">♫ Putar suasana</button>
+</div>
+
+<div class="modal" id="modal">
+  <button class="close" id="close">×</button>
+  <img id="modalImg" src="" alt="Foto">
+</div>
+
+<script>
+const reveals=document.querySelectorAll('.reveal');
+const observer=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')});
+},{threshold:.12});
+reveals.forEach(el=>observer.observe(el));
+
+function heartBurst(count=16){
+  for(let i=0;i<count;i++){
+    const h=document.createElement('div');
+    h.className='heart';
+    h.textContent=['❤️','🌻','💛','✨'][Math.floor(Math.random()*4)];
+    h.style.left=(15+Math.random()*70)+'vw';
+    h.style.top=(70+Math.random()*25)+'vh';
+    h.style.fontSize=(14+Math.random()*22)+'px';
+    h.style.animationDuration=(2.2+Math.random()*2.5)+'s';
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),5000);
+  }
+}
+document.getElementById('heartBtn').onclick=()=>heartBurst(25);
+document.getElementById('yesBtn').onclick=()=>{
+  heartBurst(55);
+  setTimeout(()=>alert('Terima kasih sudah sampai di sini. Semoga kita punya cerita yang indah. 🌻❤️'),500);
+};
+
+const modal=document.getElementById('modal'), modalImg=document.getElementById('modalImg');
+document.querySelectorAll('.card img').forEach(img=>{
+  img.addEventListener('click',()=>{modalImg.src=img.src;modal.classList.add('open')});
+});
+document.getElementById('close').onclick=()=>modal.classList.remove('open');
+modal.addEventListener('click',e=>{if(e.target===modal)modal.classList.remove('open')});
+
+let audioCtx=null, playing=false, timer=null;
+document.getElementById('musicBtn').onclick=()=>{
+  if(!audioCtx) audioCtx=new (window.AudioContext||window.webkitAudioContext)();
+  if(playing){clearInterval(timer);playing=false;document.getElementById('musicBtn').textContent='♫ Putar suasana';return}
+  playing=true;document.getElementById('musicBtn').textContent='♫ Suasana menyala';
+  const notes=[261.63,329.63,392.00,329.63,293.66,349.23,440,349.23];
+  let i=0;
+  const play=()=>{
+    const o=audioCtx.createOscillator(), g=audioCtx.createGain();
+    o.type='sine';o.frequency.value=notes[i++%notes.length];
+    g.gain.setValueAtTime(.0001,audioCtx.currentTime);
+    g.gain.exponentialRampToValueAtTime(.055,audioCtx.currentTime+.03);
+    g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.55);
+    o.connect(g).connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+.6);
+  };
+  play();timer=setInterval(play,650);
+};
+</script>
+</body>
+</html>
